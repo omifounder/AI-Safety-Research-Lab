@@ -100,8 +100,6 @@ Bringing together mathematical foundations, formal methods, executable specifica
 
 Its central focus is establishing not simply whether an AI agent completes a task, but whether it does so correctly, within defined constraints, and with independently verifiable evidence. 
 
-Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
-
 Refer: [01-AI-Agents-Evaluation-Integrity-and-Verified-Repair](https://github.com/omifounder/01-AI-Agents-Evaluation-Integrity-and-Verified-Repair)
 
 ---
@@ -113,8 +111,6 @@ The study brings together several complementary dimensions: robust evaluation of
 
 It also investigates challenges such as reward hacking, uncertainty, incomplete observations and the gap between simulator-based validation and real-world deployment. By connecting these aspects, the case study presents a comprehensive perspective on how embodied AI systems can be evaluated, verified and controlled, with the ultimate goal of establishing not just whether an agent can accomplish a task, but whether it can do so safely, consistently and dependably.
 
-Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
-
 Refer: [02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight](https://github.com/omifounder/02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight)
 
 ---
@@ -123,8 +119,6 @@ Refer: [02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight](https://github.com
 This case study examines the safety and monitorability of reasoning-capable AI models, focusing on whether their generated reasoning traces provide reliable evidence of underlying model behaviour. It brings together theoretical foundations from information theory, causal reasoning and statistical evaluation with empirical research on monitoring architectures, detection capabilities and evaluation methodologies. 
 
 Particular attention is given to reasoning faithfulness, transparency, the limitations of external oversight, and the challenges posed by optimisation pressure and attempts to evade monitoring. By connecting these questions to broader issues of AI safety, governance and control, the study aims to develop a rigorous understanding of the opportunities and limitations of using model-generated reasoning to support reliable monitoring and oversight. Further research materials, code and executable demonstrations will follow.
-
-Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
 
 Refer: [03-Reasoning-Models-Safety-and-Monitorability](https://github.com/omifounder/03-Reasoning-Models-Safety-and-Monitorability)
 
@@ -136,8 +130,6 @@ The Indirect Object Identification (IOI) circuit in GPT-2 Small provides a rich 
 It explores how different intervention strategies, baselines, and measurement choices can lead to complementary or apparently conflicting conclusions about the same proposed mechanism. In particular, it highlights the distinction between demonstrating that a component influences a model’s output and establishing that it is necessary, sufficient, or part of a faithful and complete explanation. By examining intervention effects, component interactions, redundancy, robustness, and explanatory faithfulness within a single empirical setting, the case study illustrates both the strengths and limitations of current causal approaches to mechanistic interpretability. 
 
 It also raises broader questions about what constitutes convincing causal evidence, how disagreements between measurements should be interpreted, and how more rigorous standards for evaluating mechanistic explanations can be developed.
-
-Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
 
 Refer: [04-Causal-Measurement-IOI-Circuit](https://github.com/omifounder/04-Causal-Measurement-IOI-Circuit)
 
