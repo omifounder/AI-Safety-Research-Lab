@@ -8,7 +8,7 @@
 *Concept2Code Series*
 
 ---
-![Free Online Book, Code, and Learning Resources](assets/free-access.svg)
+## Free Online Book, Code, and Learning Resources
 
 <table>
 <tr>
