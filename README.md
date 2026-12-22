@@ -13,8 +13,8 @@
 <table>
 <tr>
 <td width="35%" valign="top" align="center">
-<a href="assets/AI Safety_ Science_and_Engineering.png">
-<img src="assets/AI Safety_ Science_and_Engineering.png"
+<a href="assets/AI_Safety_ Science_and_Engineering.png">
+<img src="assets/AI_Safety_ Science_and_Engineering.png"
      alt="AI Safety: Science and Engineering book cover"
      width="100%">
 </a>
