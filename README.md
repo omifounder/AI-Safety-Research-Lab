@@ -89,6 +89,10 @@ Please see the repository's licensing information for permissions relating to re
 
 Four technical case studies explore how AI safety principles can be translated into practical evaluation, measurement, verification and oversight.
 
+## A Case Study in Evaluation Integrity, Independent Verification and Verified Oversight
+
+Trustworthy AI Agents is a technical research case study investigating how increasingly autonomous AI agents can be evaluated, verified, and monitored to establish their reliability, correctness, and safety. It explores four interconnected dimensions: evaluation integrity, independent verification, verified repair and trustworthy reporting, and AI control and scalable oversight. Bringing together mathematical foundations, formal methods, executable specifications, property-based and metamorphic testing, experimental analysis, and practical implementations, the case study examines challenges such as misleading performance measurements, evaluation vulnerabilities, the absence of trusted verification oracles, and the difficulty of overseeing autonomous systems at scale. Its central focus is establishing not simply whether an AI agent completes a task, but whether it does so correctly, within defined constraints, and with independently verifiable evidence. Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
+
 ---
 
 # 3. Concept2Code Methodology
