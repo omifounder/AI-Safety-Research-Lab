@@ -111,17 +111,12 @@ Do not stop at understanding an idea. Learn how to implement it, evaluate it and
 
 The lab aims to bring together practical resources that support research, learning and engineering, including:
 
-Source code and reproducible examples.
-
-Technical diagrams and visual explanations.
-
-Evaluation methods, metrics and experimental workflows.
-
-Research papers and methodological references.
-
-Evidence, verification and assurance artefacts.
-
-Supplementary material accompanying the book and case studies.
+- Source code and reproducible examples.
+- Technical diagrams and visual explanations.
+- Evaluation methods, metrics and experimental workflows.
+- Research papers and methodological references.
+- Evidence, verification and assurance artefacts.
+- Supplementary material accompanying the book and case studies.
 
 Resources will be published in their respective repositories as they become available.
 
@@ -131,20 +126,16 @@ The AI Safety Research Lab is an independent research and educational initiative
 
 Its work emphasizes:
 
-Trustworthy AI system design and evaluation.
+- Trustworthy AI system design and evaluation.
+- Independent verification and reproducible evidence.
+- Mechanistic interpretability and causal measurement.
+- Monitoring, oversight and runtime assurance.
+- End-to-end engineering approaches to AI safety.
 
-Independent verification and reproducible evidence.
-
-Mechanistic interpretability and causal measurement.
-
-Monitoring, oversight and runtime assurance.
-
-End-to-end engineering approaches to AI safety.
-
-Author and initiative lead: Om Sonie
+### Author and initiative lead: Om Sonie
 
 The lab brings together research, engineering and education through a shared objective:
 
 Building AI systems whose safety claims can be evaluated, verified and supported by evidence.
 
-AI Safety Research Lab — Research. Understand. Implement. Verify.
+* AI Safety Research Lab — Research. Understand. Implement. Verify. *
