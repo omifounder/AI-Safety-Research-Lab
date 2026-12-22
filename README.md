@@ -101,7 +101,7 @@ Its central focus is establishing not simply whether an AI agent completes a tas
 
 Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
 
-For more details refer: [01-AI-Agents-Evaluation-Integrity-and-Verified-Repair](https://github.com/omifounder/01-AI-Agents-Evaluation-Integrity-and-Verified-Repair)
+Refer: [01-AI-Agents-Evaluation-Integrity-and-Verified-Repair](https://github.com/omifounder/01-AI-Agents-Evaluation-Integrity-and-Verified-Repair)
 
 ---
 ## Case Study 02: Building Trustworthy Embodied AI — From Vision–Language–Action Evaluation to Verified Oversight
@@ -113,6 +113,8 @@ The study brings together several complementary dimensions: robust evaluation of
 It also investigates challenges such as reward hacking, uncertainty, incomplete observations and the gap between simulator-based validation and real-world deployment. By connecting these aspects, the case study presents a comprehensive perspective on how embodied AI systems can be evaluated, verified and controlled, with the ultimate goal of establishing not just whether an agent can accomplish a task, but whether it can do so safely, consistently and dependably.
 
 Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
+
+Refer: [02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight](https://github.com/omifounder/02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight)
 
 ---
 
