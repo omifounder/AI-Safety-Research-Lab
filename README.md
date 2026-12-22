@@ -120,6 +120,8 @@ The lab aims to bring together practical resources that support research, learni
 
 Resources will be published in their respective repositories as they become available.
 
+---
+
 # 4. About the AI Safety Research Lab
 
 The AI Safety Research Lab is an independent research and educational initiative focused on making AI safety more scientifically grounded, technically rigorous and practically implementable.
