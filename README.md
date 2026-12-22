@@ -84,7 +84,7 @@ Readers can use the material for independent study, university teaching, researc
 
 Please see the repository's licensing information for permissions relating to reuse, redistribution, modification, and commercial use.
 
-For more details refer: [AI Safety: Science and Engineering - Book]([(https://github.com/omifounder/AI-Safety-Science-and-Engineering-Book))
+For more details refer: [AI Safety: Science and Engineering - Book](https://github.com/omifounder/AI-Safety-Science-and-Engineering-Book)
 
 ---
 # 2. End-to-End AI Safety Case Studies
