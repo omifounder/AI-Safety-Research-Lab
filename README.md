@@ -5,7 +5,6 @@ Welcome to the AI Safety Research Lab, a research and learning initiative focuse
 - technical book
 - four end-to-end case studies
 - study notes
-- implementation resources
 - Concept2Code Series teaching methodology.
 
 Website: https://aisafetyresearchlab.com
