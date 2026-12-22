@@ -112,6 +112,29 @@ Further details, supporting research materials, and accompanying code and execut
 
 ---
 
+Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
+
+---
+## Case Study 03: Safety and Monitorability of Reasoning Models: Faithfulness, Evaluation and Oversi
+
+This case study examines the safety and monitorability of reasoning-capable AI models, focusing on whether their generated reasoning traces provide reliable evidence of underlying model behaviour. It brings together theoretical foundations from information theory, causal reasoning and statistical evaluation with empirical research on monitoring architectures, detection capabilities and evaluation methodologies. 
+
+Particular attention is given to reasoning faithfulness, transparency, the limitations of external oversight, and the challenges posed by optimisation pressure and attempts to evade monitoring. By connecting these questions to broader issues of AI safety, governance and control, the study aims to develop a rigorous understanding of the opportunities and limitations of using model-generated reasoning to support reliable monitoring and oversight. Further research materials, code and executable demonstrations will follow.
+
+Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
+
+---
+## Case Study 04: Causal Measurement and Mechanistic Analysis of the Indirect Object Identification Circuit
+
+The Indirect Object Identification (IOI) circuit in GPT-2 Small provides a rich case study for examining how causal mechanisms underlying neural network behaviour can be identified, measured, and validated. Focusing on the model’s ability to identify an indirect object in structured linguistic contexts, the case study brings together several aspects of mechanistic interpretability, including circuit discovery and decomposition, activation patching, ablation, path-based interventions, and the evaluation of causal contributions from individual components and computational pathways. 
+
+It explores how different intervention strategies, baselines, and measurement choices can lead to complementary or apparently conflicting conclusions about the same proposed mechanism. In particular, it highlights the distinction between demonstrating that a component influences a model’s output and establishing that it is necessary, sufficient, or part of a faithful and complete explanation. By examining intervention effects, component interactions, redundancy, robustness, and explanatory faithfulness within a single empirical setting, the case study illustrates both the strengths and limitations of current causal approaches to mechanistic interpretability. 
+
+It also raises broader questions about what constitutes convincing causal evidence, how disagreements between measurements should be interpreted, and how more rigorous standards for evaluating mechanistic explanations can be developed.
+
+Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
+
+---
 # 3. Concept2Code Methodology
 
 From conceptual understanding to practical implementation and evidence.
