@@ -12,7 +12,7 @@ GitHub: https://github.com/omifounder
 
 ---
 
-# 1 AI Safety: Science and Engineering - Book
+# 1. AI Safety: Science and Engineering - Book
 
 ### Foundations, Methods, and End-to-End Case Studies
 
@@ -85,3 +85,66 @@ Readers can use the material for independent study, university teaching, researc
 Please see the repository's licensing information for permissions relating to reuse, redistribution, modification, and commercial use.
 
 ---
+# End-to-End AI Safety Case Studies
+
+Four technical case studies explore how AI safety principles can be translated into practical evaluation, measurement, verification and oversight.
+
+---
+
+# Concept2Code Methodology
+
+From conceptual understanding to practical implementation and evidence.
+
+The Concept2Code Series is a defining part of this initiative.
+
+The methodology connects theoretical understanding with hands-on implementation. It progresses from concepts and technical foundations through methods, implementation, evidence and system-level integration.
+
+Om Sonie has delivered more than 10 Concept2Code-style tutorials and workshops at more than 10 international conferences as first author.
+
+This teaching approach informs the design of the book, case studies and learning resources.
+
+## The central principle is simple:
+
+Do not stop at understanding an idea. Learn how to implement it, evaluate it and establish evidence that it works.
+
+5. Learning and Technical Resources
+
+The lab aims to bring together practical resources that support research, learning and engineering, including:
+
+Source code and reproducible examples.
+
+Technical diagrams and visual explanations.
+
+Evaluation methods, metrics and experimental workflows.
+
+Research papers and methodological references.
+
+Evidence, verification and assurance artefacts.
+
+Supplementary material accompanying the book and case studies.
+
+Resources will be published in their respective repositories as they become available.
+
+# About the AI Safety Research Lab
+
+The AI Safety Research Lab is an independent research and educational initiative focused on making AI safety more scientifically grounded, technically rigorous and practically implementable.
+
+Its work emphasizes:
+
+Trustworthy AI system design and evaluation.
+
+Independent verification and reproducible evidence.
+
+Mechanistic interpretability and causal measurement.
+
+Monitoring, oversight and runtime assurance.
+
+End-to-end engineering approaches to AI safety.
+
+Author and initiative lead: Om Sonie
+
+The lab brings together research, engineering and education through a shared objective:
+
+Building AI systems whose safety claims can be evaluated, verified and supported by evidence.
+
+AI Safety Research Lab — Research. Understand. Implement. Verify.
