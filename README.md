@@ -165,8 +165,16 @@ The lab aims to bring together practical resources that support research, learni
 Resources will be published in their respective repositories as they become available.
 
 ---
+# 4 BlueDot's Technical AI Safety Course - Study Notes
 
-# 4. About the AI Safety Research Lab
+An independently developed study guide accompanying BlueDot Impact's Technical AI Safety course. It consolidates the key concepts, research papers, technical frameworks and learning objectives across all six course units, covering topics including AI alignment, evaluation, control, interpretability, scheming and multi-agent safety. The guide also incorporates additional research and learning resources to deepen understanding beyond the core course materials.
+
+Designed as a structured reference for independent learners and aspiring AI safety researchers, it connects foundational concepts with current research directions and practical technical approaches. It includes topic-wise summaries, explanations and curated references to support systematic learning, revision and further research.
+
+**Explore the study guide, course notes and additional learning resources:** [Technical AI Safety Study Guide](https://github.com/omifounder/technical-ai-safety/)
+---
+
+# About the AI Safety Research Lab
 
 The AI Safety Research Lab is an independent research and educational initiative focused on making AI safety more scientifically grounded, technically rigorous and practically implementable.
 
