@@ -12,7 +12,7 @@ GitHub: https://github.com/omifounder
 
 ---
 
-# AI Safety: Science and Engineering - Book
+# 1 AI Safety: Science and Engineering - Book
 
 ### Foundations, Methods, and End-to-End Case Studies
 
