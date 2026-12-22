@@ -198,7 +198,5 @@ Its work emphasizes:
 ### Author and initiative lead: Om Sonie
 
 The lab brings together research, engineering and education through a shared objective:
-
 Building AI systems whose safety claims can be evaluated, verified and supported by evidence.
-
 AI Safety Research Lab — Research. Understand. Implement. Verify.
