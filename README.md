@@ -6,10 +6,7 @@ Welcome to the AI Safety Research Lab, a research and learning initiative focuse
 - four end-to-end case studies
 - study notes
 - Concept2Code Series teaching methodology.
-
-Website: https://aisafetyresearchlab.com
-GitHub: https://github.com/omifounder
-
+  
 ---
 
 # 1. AI Safety: Science and Engineering - Book
@@ -195,3 +192,7 @@ Its work emphasizes:
 The lab brings together research, engineering and education through a shared objective:
 Building AI systems whose safety claims can be evaluated, verified and supported by evidence.
 AI Safety Research Lab — Research. Understand. Implement. Verify.
+
+
+Website: https://aisafetyresearchlab.com
+GitHub: https://github.com/omifounder
