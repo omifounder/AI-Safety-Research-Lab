@@ -171,7 +171,9 @@ An independently developed study guide accompanying BlueDot Impact's Technical A
 
 Designed as a structured reference for independent learners and aspiring AI safety researchers, it connects foundational concepts with current research directions and practical technical approaches. It includes topic-wise summaries, explanations and curated references to support systematic learning, revision and further research.
 
-**Explore the study guide, course notes and additional learning resources:** [Technical AI Safety Study Guide](https://github.com/omifounder/technical-ai-safety/)
+
+Explore the study guide, course notes and additional learning resources: [Technical AI Safety Study Guide](https://github.com/omifounder/BlueDot-Technical-AI-Safety-Notes)
+
 ---
 
 # About the AI Safety Research Lab
