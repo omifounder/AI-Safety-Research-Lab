@@ -102,6 +102,7 @@ Its central focus is establishing not simply whether an AI agent completes a tas
 
 Refer: [01-AI-Agents-Evaluation-Integrity-and-Verified-Repair](https://github.com/omifounder/01-AI-Agents-Evaluation-Integrity-and-Verified-Repair)
 
+
 ---
 ## Case Study 02: Building Trustworthy Embodied AI — From Vision–Language–Action Evaluation to Verified Oversight
 
@@ -113,6 +114,7 @@ It also investigates challenges such as reward hacking, uncertainty, incomplete 
 
 Refer: [02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight](https://github.com/omifounder/02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight)
 
+
 ---
 ## Case Study 03: Safety and Monitorability of Reasoning Models: Faithfulness, Evaluation and Oversight
 
@@ -121,6 +123,7 @@ This case study examines the safety and monitorability of reasoning-capable AI m
 Particular attention is given to reasoning faithfulness, transparency, the limitations of external oversight, and the challenges posed by optimisation pressure and attempts to evade monitoring. By connecting these questions to broader issues of AI safety, governance and control, the study aims to develop a rigorous understanding of the opportunities and limitations of using model-generated reasoning to support reliable monitoring and oversight. Further research materials, code and executable demonstrations will follow.
 
 Refer: [03-Reasoning-Models-Safety-and-Monitorability](https://github.com/omifounder/03-Reasoning-Models-Safety-and-Monitorability)
+
 
 ---
 ## Case Study 04: Causal Measurement and Mechanistic Analysis of the Indirect Object Identification Circuit
@@ -132,6 +135,7 @@ It explores how different intervention strategies, baselines, and measurement ch
 It also raises broader questions about what constitutes convincing causal evidence, how disagreements between measurements should be interpreted, and how more rigorous standards for evaluating mechanistic explanations can be developed.
 
 Refer: [04-Causal-Measurement-IOI-Circuit](https://github.com/omifounder/04-Causal-Measurement-IOI-Circuit)
+
 
 ---
 # 3. Concept2Code Methodology
