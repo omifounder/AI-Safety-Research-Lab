@@ -1,11 +1,14 @@
 # AI-Safety-Research-Lab
 ### Science · Engineering · Evidence · Trustworthy AI
 
-Learn the science. Understand the methods. Build the systems. Verify the evidence.
+Welcome to the AI Safety Research Lab, a research and learning initiative focused on the scientific foundations, engineering methods and practical evaluation of safe, reliable and trustworthy AI systems. Learn the science. Understand the methods. Build the systems. Verify the evidence.
 
-Welcome to the AI Safety Research Lab, a research and learning initiative focused on the scientific foundations, engineering methods and practical evaluation of safe, reliable and trustworthy AI systems.
-
-The lab brings together a technical book, study notes, end-to-end case studies, implementation resources and the Concept2Code Series teaching methodology.
+The lab brings together a 
+- technical book
+- end-to-end case studies
+- study notes
+- implementation resources
+- Concept2Code Series teaching methodology.
 
 Website: https://aisafetyresearchlab.com
 GitHub: https://github.com/omifounder
