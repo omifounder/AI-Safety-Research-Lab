@@ -201,4 +201,4 @@ The lab brings together research, engineering and education through a shared obj
 
 Building AI systems whose safety claims can be evaluated, verified and supported by evidence.
 
-* AI Safety Research Lab — Research. Understand. Implement. Verify. *
+AI Safety Research Lab — Research. Understand. Implement. Verify.
