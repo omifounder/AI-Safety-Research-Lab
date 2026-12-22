@@ -117,10 +117,6 @@ Further details, supporting research materials, and accompanying code and execut
 Refer: [02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight](https://github.com/omifounder/02-Embodied-AI-VLA-Evaluation-and-Verified-Oversight)
 
 ---
-
-Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
-
----
 ## Case Study 03: Safety and Monitorability of Reasoning Models: Faithfulness, Evaluation and Oversight
 
 This case study examines the safety and monitorability of reasoning-capable AI models, focusing on whether their generated reasoning traces provide reliable evidence of underlying model behaviour. It brings together theoretical foundations from information theory, causal reasoning and statistical evaluation with empirical research on monitoring architectures, detection capabilities and evaluation methodologies. 
@@ -128,6 +124,8 @@ This case study examines the safety and monitorability of reasoning-capable AI m
 Particular attention is given to reasoning faithfulness, transparency, the limitations of external oversight, and the challenges posed by optimisation pressure and attempts to evade monitoring. By connecting these questions to broader issues of AI safety, governance and control, the study aims to develop a rigorous understanding of the opportunities and limitations of using model-generated reasoning to support reliable monitoring and oversight. Further research materials, code and executable demonstrations will follow.
 
 Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
+
+Refer: [03-Reasoning-Models-Safety-and-Monitorability](https://github.com/omifounder/03-Reasoning-Models-Safety-and-Monitorability)
 
 ---
 ## Case Study 04: Causal Measurement and Mechanistic Analysis of the Indirect Object Identification Circuit
@@ -139,6 +137,8 @@ It explores how different intervention strategies, baselines, and measurement ch
 It also raises broader questions about what constitutes convincing causal evidence, how disagreements between measurements should be interpreted, and how more rigorous standards for evaluating mechanistic explanations can be developed.
 
 Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
+
+Refer: [04-Causal-Measurement-IOI-Circuit](https://github.com/omifounder/04-Causal-Measurement-IOI-Circuit)
 
 ---
 # 3. Concept2Code Methodology
