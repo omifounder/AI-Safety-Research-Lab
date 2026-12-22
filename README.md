@@ -10,6 +10,8 @@ The lab brings together a technical book, study notes, end-to-end case studies, 
 Website: https://aisafetyresearchlab.com
 GitHub: https://github.com/omifounder
 
+---
+
 # AI Safety: Science and Engineering - Book
 
 ### Foundations, Methods, and End-to-End Case Studies
