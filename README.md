@@ -85,13 +85,13 @@ Readers can use the material for independent study, university teaching, researc
 Please see the repository's licensing information for permissions relating to reuse, redistribution, modification, and commercial use.
 
 ---
-# End-to-End AI Safety Case Studies
+# 3 End-to-End AI Safety Case Studies
 
 Four technical case studies explore how AI safety principles can be translated into practical evaluation, measurement, verification and oversight.
 
 ---
 
-# Concept2Code Methodology
+# 3 Concept2Code Methodology
 
 From conceptual understanding to practical implementation and evidence.
 
@@ -120,7 +120,7 @@ The lab aims to bring together practical resources that support research, learni
 
 Resources will be published in their respective repositories as they become available.
 
-# About the AI Safety Research Lab
+# 4 About the AI Safety Research Lab
 
 The AI Safety Research Lab is an independent research and educational initiative focused on making AI safety more scientifically grounded, technically rigorous and practically implementable.
 
