@@ -100,6 +100,17 @@ Its central focus is establishing not simply whether an AI agent completes a tas
 Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
 
 ---
+## Case Study 02: Building Trustworthy Embodied AI — From Vision–Language–Action Evaluation to Verified Oversight
+
+The Trustworthy Embodied AI case study explores how Vision–Language–Action (VLA) models can move from demonstrating task-solving capabilities to operating safely and reliably in real-world environments. It examines the interplay between visual perception, language understanding and action generation, using emerging models such as RT-2, OpenVLA and π0 as examples. 
+
+The study brings together several complementary dimensions: robust evaluation of embodied agents using benchmarks such as LIBERO and RoboCasa; assessment of complete action trajectories rather than task-success scores alone; independent verification through formal specifications, temporal logic and runtime monitoring; and safety oversight through constrained decision-making, control barrier functions, intervention mechanisms and human supervision. 
+
+It also investigates challenges such as reward hacking, uncertainty, incomplete observations and the gap between simulator-based validation and real-world deployment. By connecting these aspects, the case study presents a comprehensive perspective on how embodied AI systems can be evaluated, verified and controlled, with the ultimate goal of establishing not just whether an agent can accomplish a task, but whether it can do so safely, consistently and dependably.
+
+Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
+
+---
 
 # 3. Concept2Code Methodology
 
