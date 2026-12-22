@@ -115,7 +115,7 @@ Further details, supporting research materials, and accompanying code and execut
 Further details, supporting research materials, and accompanying code and executable demonstrations will be made available shortly.
 
 ---
-## Case Study 03: Safety and Monitorability of Reasoning Models: Faithfulness, Evaluation and Oversi
+## Case Study 03: Safety and Monitorability of Reasoning Models: Faithfulness, Evaluation and Oversight
 
 This case study examines the safety and monitorability of reasoning-capable AI models, focusing on whether their generated reasoning traces provide reliable evidence of underlying model behaviour. It brings together theoretical foundations from information theory, causal reasoning and statistical evaluation with empirical research on monitoring architectures, detection capabilities and evaluation methodologies. 
 
