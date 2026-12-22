@@ -1,9 +1,7 @@
 # AI-Safety-Research-Lab
 ### Science · Engineering · Evidence · Trustworthy AI
 
-Welcome to the AI Safety Research Lab, a research and learning initiative focused on the scientific foundations, engineering methods and practical evaluation of safe, reliable and trustworthy AI systems. Learn the science. Understand the methods. Build the systems. Verify the evidence.
-
-The lab brings together a 
+Welcome to the AI Safety Research Lab, a research and learning initiative focused on the scientific foundations, engineering methods and practical evaluation of safe, reliable and trustworthy AI systems. Learn the science. Understand the methods. Build the systems. Verify the evidence. The lab brings together a 
 - technical book
 - end-to-end case studies
 - study notes
