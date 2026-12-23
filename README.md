@@ -120,7 +120,6 @@ Particular attention is given to reasoning faithfulness, transparency, the limit
 
 Refer: [03-Reasoning-Models-Safety-and-Monitorability](https://github.com/omifounder/03-Reasoning-Models-Safety-and-Monitorability)
 
-
 ---
 ## Case Study 04: Causal Measurement and Mechanistic Analysis of the Indirect Object Identification Circuit
 
@@ -131,6 +130,17 @@ It explores how different intervention strategies, baselines, and measurement ch
 It also raises broader questions about what constitutes convincing causal evidence, how disagreements between measurements should be interpreted, and how more rigorous standards for evaluating mechanistic explanations can be developed.
 
 Refer: [04-Causal-Measurement-IOI-Circuit](https://github.com/omifounder/04-Causal-Measurement-IOI-Circuit)
+
+---
+## Case Study 05: Safety of Long-Term Human–AI Interaction — Evaluating Memory, Relationships, Privacy and Human Autonomy
+
+This case study investigates how AI safety can be understood, evaluated and supported across persistent human–AI interactions. Unlike conventional evaluations that focus primarily on individual model responses or task completion, it examines how risks and safety requirements can evolve through repeated conversations, personalisation, memory and socially interactive behaviour. 
+
+It brings together five interconnected dimensions: conversational interaction, relational behaviour over time, memory and personalisation, privacy and user control, and human safety and autonomy. Using a proposed privacy-first AI companion as an illustrative research system, the case study explores how responsible interaction requirements can be translated into observable behaviours, multi-session test scenarios, evaluation rubrics and reproducible experimental workflows. 
+
+Practical demonstrations using synthetic conversational data examine response quality, consistency, memory retrieval and forgetting, privacy controls, safety boundaries and the preservation of human agency. The central objective is to develop an evidence-driven approach to assessing not only whether an AI system behaves appropriately in an individual interaction, but also whether its behaviour remains responsible across an evolving relationship with its users.
+
+Refer: Refer: [05-Safety-of-Long-Term-Human-AI-Interaction](https://github.com/omifounder/05-Safety-of-Long-Term-Human-AI-Interaction)
 
 
 ---
