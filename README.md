@@ -16,6 +16,8 @@ Welcome to the AI Safety Research Lab, a research and learning initiative focuse
 **Om Sonie**  
 *Concept2Code Series*
 
+For more details refer: [AI Safety: Science and Engineering - Book](https://github.com/omifounder/AI-Safety-Science-and-Engineering-Book)
+
 ---
 ## Free Online Book, Code, and Learning Resources
 
