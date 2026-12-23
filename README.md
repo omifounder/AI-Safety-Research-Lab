@@ -54,7 +54,7 @@ engineering approaches, and end-to-end case studies.
 
 <h3>Book at a Glance</h3>
 
-<p><strong>6 Parts | 23 Chapters | 4 End-to-End Case Studies</strong></p>
+<p><strong>6 Parts | 24 Chapters | 5 End-to-End Case Studies</strong></p>
 
 </td>
 </tr>
